@@ -15,15 +15,14 @@ function App() {
 
      const suma = v1 + v2
 
-     const nuevo ={
+     const nuevo = {
           resultado : suma,
           valor1    : v1,
           valor2    : v2
      }
-
-   setOperacion([nuevo, ...operaciones])
-   event.target.valor1.value = '';
-   event.target.valor2.value = '';
+    setOperacion([nuevo, ...operaciones])
+    event.target.valor1.value = '';
+    event.target.valor2.value = '';
 
   }
 
@@ -32,6 +31,7 @@ function App() {
         <form onSubmit={sumar}>
            <p>Ingrese primer  valor: <input type = "text" name = "valor1" /> </p>
            <p>Ingrese segundo valor: <input type = "text" name = "valor2" /> </p>
+
            <input type="submit" value="Sumar" />
         </form>
         <ListadoResultados resultados={operaciones}   />
